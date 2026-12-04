@@ -1,4 +1,4 @@
-# @jenny2588/shuffle-array (Class 2 Example - semi 5)
+# @jenny2588/shuffle-array (Class 2 Example)
 
 > A small library that takes an array as input and returns a new array that is shuffled.
 
