@@ -6,7 +6,7 @@
 
 - [Installation](#installation)
 - [Usage](#usage)
-   - [Examples](#examples)
+- [Examples](#examples)
 - [Contribution](#contribution)
 - [Security](#security)
 - [License](#license)
